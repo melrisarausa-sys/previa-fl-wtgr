@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Dra. Fernanda Leão | Médica em Barra do Corda - MA</title>
+<meta name="description" content="Medicina da família com atenção à saúde mental. Agende sua consulta.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;1,300&display=swap" media="print" onload="this.media='all'">
+<style>
+:root{--vinho:#770000;--verm:#B40000;--escuro:#770000;--bege:#efe5dc;--creme:#f5eee7;--off:#fcf9f5;--ouro:#c9a24c;--ouro2:#80611d;--txt:#2b1a17;--claro:#f4dea0}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font:300 18px/1.7 Roboto,Arial,sans-serif;color:var(--txt);background:var(--off);overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit}ul,ol{list-style:none}
+h1,h2,h3{font-weight:300;line-height:1.12;letter-spacing:-.015em;text-wrap:balance}p{text-wrap:pretty}
+em{font-style:italic;color:var(--vinho)}.dark em{color:var(--claro)}
+h2{font-size:clamp(2.2rem,3.7vw,3.5rem)}h3{font-size:1.5rem}
+.w{width:min(1360px,100% - 56px);margin-inline:auto}
+section{padding:clamp(80px,8.5vw,128px) 0}
+.eye{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ouro2);font-weight:500;margin-bottom:18px;display:flex;align-items:center;gap:14px}
+.eye:before{content:"";width:34px;height:1px;background:var(--ouro);flex:none}
+.centro{text-align:center}.centro .eye{justify-content:center}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:14px;background:var(--vinho);color:#fff;text-decoration:none;font-weight:500;font-size:1rem;padding:19px 38px;border-radius:99px;box-shadow:0 14px 28px #4d03032e;transition:transform .25s,background .25s;text-align:center}
+.btn:hover{background:var(--vinho);transform:translateY(-3px)}
+.btn:after{content:"";position:absolute;inset:0;border-radius:inherit;border:1px solid var(--vinho);animation:ring 2.8s ease-out infinite;pointer-events:none}
+@keyframes ring{0%{opacity:.7;transform:scale(1)}70%,100%{opacity:0;transform:scale(1.06,1.4)}}
+.hdr{position:fixed;left:0;right:0;top:0;z-index:20;background:var(--bege);border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
+.hdr.rolou{background:#fcf9f5f2;border-color:#7700001c}
+.hdr .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:128px;transition:height .3s}
+.hdr.rolou .w{height:96px}
+.hdr img{height:100px;width:auto;transition:height .3s}.hdr.rolou img{height:78px}
+.hdr .btn{padding:15px 30px;font-size:.92rem}.hdr .btn:after{display:none}
+.hero{--ov:120px;background:var(--bege);padding:128px 0 0;position:relative;overflow:hidden}
+.hero .g{display:grid;grid-template-columns:.98fr 1.02fr;gap:48px;height:max(660px,100vh - 128px)}
+.htxt{align-self:center;padding:20px 0 calc(var(--ov) + 20px)}
+.htxt>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}.htxt>:nth-child(2){animation-delay:.15s}.htxt>:nth-child(3){animation-delay:.3s}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+h1{font-size:clamp(2.7rem,min(5vw,9.4vh),5rem);line-height:1.06}
+.htxt p{margin:28px 0 38px;max-width:31em;font-size:1.15rem}
+.hfoto{position:relative;min-height:0;animation:fade 1.2s ease both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.hfoto img{position:absolute;left:0;top:20px;width:100%;height:calc(100% - 20px - var(--ov));object-fit:contain;object-position:center bottom}
+.sobreposto{position:relative;z-index:2;margin-top:-120px;background:linear-gradient(var(--bege) 120px,var(--off) 120px)}
+.caixa{background:var(--creme);border-radius:34px;padding:clamp(48px,6vw,84px) clamp(22px,4vw,60px);box-shadow:0 -8px 40px #4d03030d,0 26px 60px #4d030314}
+.caixa>.centro{max-width:760px;margin:0 auto}.caixa>.centro>p:last-child{margin-top:20px}
+.bgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:52px}
+.bcard{background:var(--off);border:1px solid #c9a24c80;border-radius:28px;padding:38px 34px}
+.bcard .eye:before{display:none}.bcard h3{margin-bottom:12px;font-size:1.7rem}
+.shead .lead{margin-top:20px;max-width:62ch}
+.agrid{display:grid;grid-template-columns:repeat(4,1fr);gap:34px;margin:60px 0 52px}
+.arte{aspect-ratio:64/90;border-radius:50% 0 50% 0/34% 0 34% 0;background:radial-gradient(circle at 70% 20%,#b40000,#5c0000 55%,#2c0000);border:2px solid var(--ouro);display:grid;place-items:center;color:var(--claro);animation:flutua 3.6s ease-in-out infinite alternate}
+.area:nth-child(2n) .arte{animation-direction:alternate-reverse}
+@keyframes flutua{from{transform:translateY(12px)}to{transform:translateY(-12px)}}
+.arte svg{width:42%;height:auto;stroke-width:.8}
+.area h3{color:var(--vinho);margin:34px 0 12px}.area p{font-size:.97rem}
+.folha{position:relative;padding:10px;border:1px solid var(--ouro);border-radius:130px 18px 130px 18px;box-shadow:0 22px 50px #4d03031c}
+.folha img{width:100%;height:auto;border-radius:120px 10px 120px 10px}
+.bege{background:var(--bege)}
+.abord{display:grid;grid-template-columns:.92fr 1.08fr;gap:80px;align-items:start}
+.abord .folha{position:sticky;top:130px;max-width:560px;width:100%}
+.abord h2{margin-bottom:28px}.abord p+p{margin-top:16px}
+.pilares{display:grid;gap:20px;margin-top:40px}
+.pilares li{background:var(--off);border-radius:34px 8px 34px 8px;padding:30px 34px}
+.pilares h3{display:flex;align-items:center;gap:14px;color:var(--vinho);margin-bottom:8px}
+.ic{display:inline-flex}.ic svg{width:26px;height:26px}
+blockquote{border-left:1px solid var(--ouro);padding-left:26px;margin-top:42px;font-size:1.55rem;line-height:1.5}
+.dark{background:var(--escuro);color:#fbf1e8}.dark .eye{color:var(--claro)}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.duas>div+div{border-left:1px solid #c9a24c80;padding-left:80px}
+.duas h2{margin-bottom:28px}.duas p+p{margin-top:16px}
+.duas h3{font-size:clamp(1.8rem,2.8vw,2.6rem);margin-bottom:22px}
+.dark .btn{background:var(--off);color:var(--escuro);margin-top:34px}.dark .btn:after{border-color:var(--off)}
+.sobre{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+.sobre .folha{max-width:560px;width:100%}
+.sobre .txt{border-left:1px solid #c9a24c80;padding-left:64px}
+.sobre h2{font-size:clamp(2.5rem,4.2vw,4rem)}
+.cargo{font-size:.82rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;margin:16px 0 34px}
+.sobre .txt p+p{margin-top:16px}
+.passos{background:var(--creme);overflow:hidden}
+.trilho{margin-top:56px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.fila{display:flex;width:max-content;animation:passos 36s linear infinite}
+.trilho:hover .fila{animation-play-state:paused}
+@keyframes passos{to{transform:translateX(-50%)}}
+.step{width:min(370px,76vw);margin-right:24px;background:var(--vinho);color:#fbf1e8;border-radius:56px 10px 56px 10px;padding:38px 36px 44px}
+.num{display:block;font-size:3.4rem;line-height:1;color:var(--claro);margin-bottom:34px}
+.step h3{margin-bottom:14px}
+.frase h2{max-width:19em;margin:0 auto 22px}
+.faq{max-width:940px;margin:50px auto 0}
+details{border-top:1px solid #77000022}details:last-child{border-bottom:1px solid #77000022}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:28px 4px;font-size:1.28rem}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--vinho);font-size:1.7rem;line-height:1}details[open] summary:after{content:"\2212"}
+details p{padding:0 4px 28px;max-width:64ch}
+.final{padding-bottom:0;overflow:hidden}
+.final h2{max-width:15em;margin:0 auto 26px;font-size:clamp(2.4rem,4.6vw,4.4rem)}.final .w>p:not(.eye){margin:0 auto 36px;max-width:36em}
+.fita{margin-top:clamp(70px,8vw,110px);border-top:1px solid #c9a24c80;padding:26px 0;overflow:hidden}
+.corre{display:flex;align-items:center;width:max-content;animation:passos 40s linear infinite}
+.corre span{font-size:clamp(1.5rem,2.6vw,2.3rem);font-style:italic;color:var(--vinho);white-space:nowrap;margin:0 34px}
+.corre i{width:8px;height:8px;border-radius:50%;background:var(--ouro);flex:none}
+footer{background:var(--escuro);color:#f8eee4;padding:90px 0 34px;font-size:1rem}
+.fg{display:grid;grid-template-columns:1.2fr .8fr;gap:70px;align-items:center}
+.fg>div:first-child>img{width:min(430px,100%);height:auto;margin-bottom:46px}
+footer a{text-decoration:none}footer a:hover{color:var(--claro)}
+.cont li{padding:6px 0}
+footer .folha{max-width:430px;width:100%;justify-self:end}
+.aviso{border-top:1px solid #ffffff1f;margin:64px auto 0;padding-top:28px;text-align:center;max-width:900px;font-size:.88rem;opacity:.85}
+.copy{text-align:center;margin-top:18px;font-size:.85rem}.copy a{text-decoration:underline;white-space:nowrap}
+.zap{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 22px #0004;transition:opacity .3s,visibility .3s}
+.zap svg{width:32px;height:32px;fill:#fff}.zap.off{opacity:0;visibility:hidden}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}.js .rv.on{opacity:1;transform:none}
+.parado,.parado *{animation-play-state:paused!important}
+@media(max-width:1100px){.agrid{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){body{font-size:17px}.w{width:calc(100% - 36px)}
+.hdr .w,.hdr.rolou .w{height:88px}.hdr img,.hdr.rolou img{height:70px}.hdr .btn{padding:12px 18px;font-size:.84rem}
+.hero{--ov:70px;padding-top:88px}.hero .g{grid-template-columns:1fr;gap:0;height:auto}
+.htxt{padding:34px 0 8px;text-align:center}h1{font-size:clamp(2.3rem,10.4vw,3.8rem)}.htxt p{margin:20px auto 28px;font-size:1.06rem}
+.hfoto{padding-bottom:70px}.hfoto img{position:static;width:min(430px,100%);height:auto;margin:16px auto 0}
+.sobreposto{margin-top:-70px;background:linear-gradient(var(--bege) 70px,var(--off) 70px)}
+.bgrid,.abord,.duas,.sobre,.fg{grid-template-columns:1fr;gap:40px}.bgrid{gap:18px;margin-top:36px}
+.abord .folha{position:relative;top:0;margin-inline:auto}.sobre .folha{margin-inline:auto}
+.duas>div+div{border-left:0;border-top:1px solid #c9a24c80;padding:40px 0 0}
+.sobre .txt{border-left:0;padding-left:0}
+footer .folha{justify-self:center}.fg>div:first-child{text-align:center}.fg>div:first-child>img{margin-inline:auto;margin-bottom:28px}}
+@media(max-width:600px){.agrid{grid-template-columns:1fr;gap:56px}.area{text-align:center}.arte{aspect-ratio:4/3;width:min(320px,100%);margin-inline:auto}.arte svg{width:28%}
+h2{font-size:2.15rem}.btn{padding:18px 26px}blockquote{font-size:1.3rem}summary{font-size:1.1rem;padding:22px 2px}.caixa{border-radius:26px}}
+@media(max-width:380px){h2{font-size:1.95rem}h1{font-size:2.25rem}.hdr img,.hdr.rolou img{height:60px}.hdr .btn{padding:11px 13px;font-size:.8rem}.sobre h2{font-size:2.2rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.btn:after{display:none}
+.trilho{-webkit-mask-image:none;mask-image:none}.fila{width:auto;flex-wrap:wrap;justify-content:center;gap:24px}.step{margin:0}.step[aria-hidden]{display:none}}
+
+/* topo: foto em círculo (referência Marcela) */
+.hero{--ov:0px;border-bottom:2px solid var(--ouro);background:radial-gradient(ellipse 42% 44% at 74% 55%,#fbf6f1,#fbf6f100 100%),var(--bege)}
+.hero .g{grid-template-columns:.96fr 1.04fr;height:max(600px,100vh - 128px)}
+.htxt{padding:24px 0 48px}
+.sobreposto{margin-top:0;background:var(--off);padding-top:64px}
+@media(max-width:900px){
+.hero{background:radial-gradient(ellipse 70% 28% at 50% 36%,#fbf6f1,#fbf6f100 100%),var(--bege)}
+.hero .g{grid-template-columns:1fr;height:auto}
+.htxt{text-align:left;padding:18px 0 52px;max-width:640px;width:100%;margin-inline:auto}
+.htxt p{margin-inline:0}
+.sobreposto{margin-top:0;background:var(--off);padding-top:44px}}
+
+/* ajustes do topo: logo, arco e assinatura */
+.hdr .w{height:168px}.hdr img{height:144px}.hdr.rolou .w{height:116px}.hdr.rolou img{height:100px}
+.hero{padding-top:168px}
+.hero .g{height:max(600px,100vh - 168px)}
+.htxt{max-width:610px;padding:8px 0 40px}
+.htxt>*{animation-fill-mode:both}.htxt>:nth-child(4){animation-delay:.45s}
+.htxt p{margin:22px 0 0}
+.htxt .assina p{margin:24px 0 24px;text-align:center;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;line-height:1.6;max-width:none}
+.assina strong{display:block;font-size:1.25rem;font-weight:400;letter-spacing:.02em;text-transform:none;color:var(--vinho);margin-bottom:4px}
+.cta{text-align:center}
+@media(min-width:901px) and (max-height:760px){
+.hdr .w{height:140px}.hdr img{height:118px}.hero{padding-top:140px}
+.hero .g{height:max(560px,100vh - 140px)}.htxt{padding:0 0 20px}h1{font-size:clamp(2.5rem,min(5vw,8vh),4rem)}.htxt p{margin-top:16px;font-size:1.02rem}.htxt .assina p{margin:14px 0 16px}.htxt .btn{padding:15px 34px}}
+@media(max-width:900px){
+.hdr .w,.hdr.rolou .w{height:124px}.hdr img,.hdr.rolou img{height:104px}
+.hero{padding-top:124px}.hero .g{height:auto}
+.htxt{max-width:640px;padding:20px 0 48px}.htxt p{margin-top:18px}}
+@media(max-width:420px){.hdr .w,.hdr.rolou .w{height:112px}.hdr img,.hdr.rolou img{height:92px}.hero{padding-top:112px}.hdr .btn{padding:12px 15px}}
+@media(max-width:380px){.hdr .w,.hdr.rolou .w{height:104px}.hdr img,.hdr.rolou img{height:82px}.hero{padding-top:104px}.assina strong{font-size:1.15rem}.htxt .assina p{letter-spacing:.08em;font-size:.74rem}}
+
+/* efeito do site da Marcela */
+.hfoto{display:flex;align-items:flex-end;justify-content:center;padding:0}
+.halo{position:relative;width:min(100%,calc((max(600px,100vh - 168px) - 24px)/1.092));aspect-ratio:1185/1294}
+.halo:before{content:"";position:absolute;left:4%;right:0;top:4%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 45%,#e5d3c1 0,#e5d3c1 58%,#e5d3c100 71%)}
+.halo:after{content:"";position:absolute;left:9%;right:-3%;top:1%;aspect-ratio:1;border-radius:50%;border:1px solid #7700008c}
+.hfoto .halo img{position:absolute;z-index:1;top:auto;bottom:0;left:52%;transform:translateX(-50%);height:94%;width:auto;max-width:none;margin:0}
+@media(min-width:901px) and (max-height:760px){.halo{width:min(100%,calc((max(560px,100vh - 140px) - 24px)/1.092))}}
+@media(max-width:900px){
+.hfoto{order:-1;display:block;min-height:calc(min(100vw,560px)*1.092 + 8px);padding:8px 0 0;margin:0 -18px}
+.halo{margin:0 auto}
+.halo{width:min(100vw,560px);height:calc(min(100vw,560px)*1.092);aspect-ratio:auto;-webkit-mask-image:linear-gradient(#000 0,#000 56%,#00000073 78%,transparent 97%);mask-image:linear-gradient(#000 0,#000 56%,#00000073 78%,transparent 97%)}
+.halo:before{left:8%;right:8%;top:3%}
+.halo:after{left:12%;right:4%;top:0}
+.hfoto .halo img{left:50%;height:97%}
+.htxt{margin-top:-24px;position:relative;z-index:2}}
+
+/* faixa abaixo do botão e botões dourados */
+.hero{border-bottom:0}
+.faixa{background:var(--vinho);overflow:hidden;position:relative;z-index:3}
+.roda{display:flex;align-items:center;width:max-content;height:56px;animation:passos 70s linear infinite}
+.roda span{white-space:nowrap;text-transform:uppercase;letter-spacing:.24em;font-size:.82rem;font-weight:500;color:var(--claro)}
+.roda i{width:26px;height:1px;background:var(--ouro);margin:0 34px;flex:none}
+.htxt .btn{background:linear-gradient(120deg,#c0913a,#f1d57e 48%,#c49a46);color:#770000;box-shadow:0 12px 26px #80611d38}
+.htxt .btn:hover{background:linear-gradient(120deg,#d0a24a,#f7e19a 48%,#d4ab56)}
+.htxt .btn:after{border-color:var(--ouro)}
+@media(min-width:901px){.hero .g{height:max(570px,100vh - 224px)}.halo{width:min(100%,calc((max(570px,100vh - 224px) - 24px)/1.092))}}
+@media(min-width:901px) and (max-height:760px){.hero .g{height:max(505px,100vh - 196px)}.halo{width:min(100%,calc((max(505px,100vh - 196px) - 24px)/1.092))}}
+@media(max-width:900px){.roda{height:50px}.roda span{font-size:.74rem}.roda i{width:20px;margin:0 24px}.htxt{padding-bottom:36px}}
+
+/* logo centralizada com o texto (só desktop) e sem traços nos títulos */
+.eye:before{display:none}
+@media(min-width:901px){.hdr .w>a:first-child{display:flex;justify-content:center;width:min(560px,calc((100% - 48px)*.48))}}
+
+/* parte 2: no celular e tablet, linha do tempo com círculos */
+.bola,.n,.bcard h3.mb,.bcard p.perg{display:none}
+@media(max-width:900px){
+.sobreposto{padding-top:56px}
+.caixa{background:none;box-shadow:none;border-radius:0;padding:0 6px 56px;max-width:660px}
+.caixa>.centro{text-align:left;margin:0}.caixa>.centro .eye{justify-content:flex-start}
+.bgrid{gap:0;margin-top:40px}
+.bcard{display:grid;grid-template-columns:68px 1fr;gap:22px;background:none;border:0;border-radius:0;padding:0 0 44px;position:relative}
+.bcard:last-child{padding-bottom:0}
+.bcard:not(:last-child):before{content:"";position:absolute;left:33.5px;top:76px;bottom:8px;width:1px;background:#77000059}
+.bola{display:grid;place-items:center;width:68px;height:68px;border-radius:50%;border:1px solid #7700008c;background:var(--off);color:var(--vinho);transition:box-shadow .5s,background .5s,color .5s}
+.bola svg{width:28px;height:28px}
+.n{display:block;font-size:.78rem;font-weight:500;letter-spacing:.2em;color:var(--ouro2);padding-top:6px}
+.bcard .eye,.bcard h3.dk{display:none}
+.bcard h3.mb{display:block;font-size:1.75rem;margin:0 0 14px}
+.bcard p.perg{display:block;border-left:2px solid var(--ouro);padding-left:14px;margin-bottom:14px;font-style:italic;font-size:1.12rem;line-height:1.5;color:var(--vinho)}
+}
+@media(max-width:380px){.bcard{grid-template-columns:56px 1fr;gap:16px}.bola{width:56px;height:56px}.bcard:not(:last-child):before{left:27.5px;top:64px}.bola svg{width:24px;height:24px}}
+
+/* parte 2: círculos pulsando em sequência e bolinha conectando */
+@media(max-width:900px){
+.bola{position:relative;animation:acende 6s ease infinite}
+.bola:after{content:"";position:absolute;inset:-7px;border-radius:50%;border:1.500px solid var(--ouro);opacity:0;animation:pulsa 6s ease-out infinite}
+.bcard:nth-child(2) .bola,.bcard:nth-child(2) .bola:after{animation-delay:2s}
+.bcard:nth-child(3) .bola,.bcard:nth-child(3) .bola:after{animation-delay:4s}
+.bcard:not(:last-child):after{content:"";position:absolute;left:28.500px;top:76px;width:11px;height:11px;border-radius:50%;background:var(--vinho);box-shadow:0 0 0 3px #c9a24c80;opacity:0;animation:liga 6s linear 1.200s infinite}
+.bcard:nth-child(2):after{animation-delay:3.200s}
+.parado *:before,.parado *:after{animation-play-state:paused!important}
+}
+@keyframes acende{0%,26%{background:var(--vinho);color:var(--claro)}33%,100%{background:var(--off);color:var(--vinho)}}
+@keyframes pulsa{0%{opacity:1;transform:scale(1)}9%{opacity:.35;transform:scale(1.2)}10%{opacity:1;transform:scale(1)}19%{opacity:.35;transform:scale(1.2)}20%{opacity:1;transform:scale(1)}29%{opacity:0;transform:scale(1.28)}30%,100%{opacity:0;transform:scale(1)}}
+@keyframes liga{0%{top:76px;opacity:0}2%{opacity:1}12%{opacity:1}13.300%{top:calc(100% - 19px);opacity:1}15%,100%{top:calc(100% - 19px);opacity:0}}
+@media(max-width:380px){.bcard:not(:last-child):after{left:22.500px;top:64px}@keyframes liga{0%{top:64px;opacity:0}2%{opacity:1}12%{opacity:1}13.300%{top:calc(100% - 19px);opacity:1}15%,100%{top:calc(100% - 19px);opacity:0}}}
+@media(max-width:900px) and (prefers-reduced-motion:reduce){.bcard:not(:last-child):after{opacity:1;top:50%}}
+
+/* título do topo no mesmo tamanho dos outros títulos */
+.htxt h1{font-size:clamp(2.2rem,3.7vw,3.5rem);line-height:1.12}
+@media(min-width:901px){.htxt{max-width:560px}}
+@media(max-width:600px){.htxt h1{font-size:2.15rem}}
+@media(max-width:380px){.htxt h1{font-size:1.95rem}}
+
+/* topo: todo o texto centralizado, apresentação em 4 linhas */
+.htxt{text-align:center}
+.htxt>p{margin-inline:auto;max-width:none}
+
+/* parte 2 no desktop: linha do tempo horizontal */
+@media(min-width:901px){
+.caixa{background:none;box-shadow:none;border-radius:0;padding:24px 0 40px}
+.bgrid{grid-template-columns:repeat(3,1fr);gap:0;margin-top:60px}
+.bcard{display:flex;flex-direction:column;align-items:center;text-align:center;background:none;border:0;border-radius:0;padding:0 22px;position:relative}
+.bola{display:grid;place-items:center;width:80px;height:80px;border-radius:50%;border:1px solid #7700008c;background:var(--off);color:var(--vinho);position:relative;animation:acende 6s ease infinite}
+.bola svg{width:34px;height:34px}
+.bola:after{content:"";position:absolute;inset:-7px;border-radius:50%;border:1.5px solid var(--ouro);opacity:0;animation:pulsa 6s ease-out infinite}
+.bcard:nth-child(2) .bola,.bcard:nth-child(2) .bola:after{animation-delay:2s}
+.bcard:nth-child(3) .bola,.bcard:nth-child(3) .bola:after{animation-delay:4s}
+.bcard:not(:last-child):before{content:"";position:absolute;top:40px;left:calc(50% + 56px);width:calc(100% - 112px);height:1px;background:#77000059}
+.bcard:not(:last-child):after{content:"";position:absolute;top:35px;left:calc(50% + 56px);width:11px;height:11px;border-radius:50%;background:var(--vinho);box-shadow:0 0 0 3px #c9a24c80;opacity:0;animation:corre-x 6s linear 1.2s infinite}
+.bcard:nth-child(2):after{animation-delay:3.2s}
+.parado *:before,.parado *:after{animation-play-state:paused!important}
+.n{display:block;font-size:.8rem;font-weight:500;letter-spacing:.2em;color:var(--ouro2);margin-top:26px}
+.bcard .eye,.bcard h3.dk{display:none}
+.bcard h3.mb{display:block;font-size:1.9rem;margin:4px 0 14px}
+.bcard p.perg{display:block;font-style:italic;font-size:1.15rem;line-height:1.5;color:var(--vinho);margin-bottom:14px}
+.bcard p{max-width:28ch;text-wrap:balance}
+}
+@keyframes corre-x{0%{left:calc(50% + 56px);opacity:0}2%{opacity:1}12%{opacity:1}13.3%{left:calc(150% - 67px);opacity:1}15%,100%{left:calc(150% - 67px);opacity:0}}
+@media(min-width:901px) and (prefers-reduced-motion:reduce){.bcard:not(:last-child):after{opacity:1;left:calc(100% - 5px)}}
+
+/* cuidados: carrossel no modelo dos depoimentos (Daiana) */
+.cuid{overflow:hidden}.cuid .centro>p{max-width:46em;margin:20px auto 0}
+.palco{display:grid;margin:60px 0 0;padding-bottom:24px;outline-offset:6px;touch-action:pan-y}
+.dep{grid-area:1/1;justify-self:center;width:min(440px,76vw);display:flex;flex-direction:column;background:var(--vinho);color:#fff;border-radius:22px;padding:38px 36px 34px;cursor:pointer;opacity:0;transform:translateX(215%) scale(.7);z-index:0;transition:transform .7s cubic-bezier(.3,.7,.2,1),opacity .7s,background .7s}
+.dep[data-pos="-3"]{transform:translateX(-215%) scale(.7)}
+.dep[data-pos="-2"]{transform:translateX(-142%) scale(.76);opacity:1;z-index:1}
+.dep[data-pos="-1"]{transform:translateX(-78%) scale(.86);opacity:1;z-index:2}
+.dep[data-pos="0"]{transform:none;opacity:1;z-index:3;box-shadow:0 24px 44px #4d030347;cursor:default}
+.dep[data-pos="1"]{transform:translateX(78%) scale(.86);opacity:1;z-index:2}
+.dep[data-pos="2"]{transform:translateX(142%) scale(.76);opacity:1;z-index:1}
+.dep .ic{color:var(--claro)}.dep .ic svg{width:46px;height:46px;stroke-width:1.2}
+.dep p{margin:22px 0 0;font-size:1.12rem;line-height:1.65;flex:1}
+.dep h3{border-bottom:1px solid #ffffff38;padding-bottom:20px;margin:0;font-size:1.65rem;font-weight:300;line-height:1.25;color:#fff;text-wrap:balance}
+.pontos{display:flex;justify-content:center;gap:6px;margin:14px 0 42px}
+.pontos button{width:24px;height:24px;border:0;background:none;display:grid;place-items:center;cursor:pointer;transition:width .3s}
+.pontos button:before{content:"";width:8px;height:8px;border-radius:9px;background:#77000040;transition:width .3s,background .3s}
+.pontos button[aria-current="true"]{width:38px}.pontos button[aria-current="true"]:before{width:28px;background:var(--vinho)}
+@media(max-width:600px){.dep{width:74vw;padding:30px 26px 28px}.dep p{font-size:1.04rem;margin:20px 0 0}.dep h3{font-size:1.4rem}
+.dep[data-pos="-1"]{transform:translateX(-86%) scale(.84)}.dep[data-pos="1"]{transform:translateX(86%) scale(.84)}
+.dep[data-pos="-2"]{transform:translateX(-160%) scale(.76)}.dep[data-pos="2"]{transform:translateX(160%) scale(.76)}}
+
+/* abordagem: o quadro tocado vem para a frente */
+.pilares li{position:relative;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:opacity .7s,transform .7s,scale .35s cubic-bezier(.3,.8,.3,1.3),translate .35s cubic-bezier(.3,.8,.3,1.3),box-shadow .35s}
+.pilares li.frente,.pilares li:focus-visible{scale:1.05;translate:0 -6px;z-index:2;box-shadow:0 22px 40px #4d030333}
+@media(hover:hover){.pilares li:hover{scale:1.05;translate:0 -6px;z-index:2;box-shadow:0 22px 40px #4d030333}}
+@media(prefers-reduced-motion:reduce){.pilares li{transition:box-shadow .2s}}
+
+/* sobre: botão dourado para o Instagram */
+.sobre .btn.ig{margin-top:34px;background:linear-gradient(120deg,#c0913a,#f1d57e 48%,#c49a46);color:#770000;box-shadow:0 12px 26px #80611d38}
+.sobre .btn.ig:hover{background:linear-gradient(120deg,#d0a24a,#f7e19a 48%,#d4ab56)}
+.sobre .btn.ig:after{border-color:var(--ouro)}
+
+/* passo a passo: quadros no modelo da Renata Trindade, no vinho da marca */
+.como{background:var(--creme)}
+.como .w{width:min(1180px,100% - 48px)}
+.como .eye{text-align:left;justify-content:flex-start}
+.quadros{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:46px 0 40px}
+.quadros li{background:var(--vinho);border:1px solid var(--vinho);border-radius:16px;padding:30px 24px 34px}
+.quadros .num{display:block;position:static;font-size:2rem;font-weight:300;line-height:1;color:var(--claro);margin-bottom:20px;background:none;border:0;width:auto;height:auto}
+.quadros h3{font-size:1.25rem;font-weight:400;color:#fff;margin-bottom:12px;text-wrap:balance}
+.quadros p{font-size:.98rem;line-height:1.7;color:#fff}
+.como .btn.linha{background:transparent;color:var(--vinho);border:1px solid var(--vinho);box-shadow:none}
+.como .btn.linha:hover{background:#7700000f}
+.como .btn.linha:after{border-color:var(--vinho)}
+@media(max-width:899px){.quadros{grid-template-columns:1fr 1fr}}
+@media(max-width:599px){.quadros{grid-template-columns:1fr;gap:14px;margin:34px 0 32px}.quadros li{padding:26px 24px}}
+
+/* cuidados: botão dourado */
+.cuid .btn.ouro{background:linear-gradient(120deg,#c0913a,#f1d57e 48%,#c49a46);color:#770000;box-shadow:0 12px 26px #80611d38}
+.cuid .btn.ouro:hover{background:linear-gradient(120deg,#d0a24a,#f7e19a 48%,#d4ab56)}
+.cuid .btn.ouro:after{border-color:var(--ouro)}
+
+/* só o vermelho exato da marca (#770000) */
+.dep{border:1px solid #ffffff4d}.dep[data-pos="-1"] *,.dep[data-pos="1"] *{opacity:.75}.dep[data-pos="-2"] *,.dep[data-pos="2"] *{opacity:.5}
+.dep *{transition:opacity .7s}
+.arte{background:var(--vinho)}
+
+/* passo a passo: fio dourado girando em volta de cada quadro; ao toque ele vem para a frente */
+@property --giro{syntax:'<angle>';initial-value:0deg;inherits:false}
+.quadros li{position:relative;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:opacity .7s,transform .7s,scale .35s cubic-bezier(.3,.8,.3,1.3),translate .35s cubic-bezier(.3,.8,.3,1.3),box-shadow .35s}
+.quadros li:before{content:"";position:absolute;inset:-6px;border-radius:21px;padding:3px;pointer-events:none;background:conic-gradient(from var(--giro),#c9a24c59 0deg,#c9a24c 60deg,#80611d 120deg,#c9a24c59 122deg,#c9a24c59 180deg,#c9a24c 240deg,#80611d 300deg,#c9a24c59 302deg);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:giro 4s linear infinite}
+@keyframes giro{to{--giro:360deg}}
+.quadros.parado li:before{animation-play-state:paused}
+.quadros li.frente,.quadros li:focus-visible{scale:1.05;translate:0 -6px;z-index:2;box-shadow:0 22px 40px #4d030347}
+@media(hover:hover){.quadros li:hover{scale:1.05;translate:0 -6px;z-index:2;box-shadow:0 22px 40px #4d030347}}
+@media(prefers-reduced-motion:reduce){.quadros li{transition:box-shadow .2s}}
+
+/* rodapé: logo pequena e nome sobre o registro */
+footer .fg>div:first-child>img{width:190px;margin-bottom:24px}
+.cont li.nome{padding:18px 0 0;font-size:1.2rem;color:var(--claro)}
+.cont li.reg{padding-top:2px}
+@media(max-width:600px){footer .fg>div:first-child>img{width:160px;margin-bottom:20px}}
+
+/* agendamento recebe a frase "buscar ajuda" */
+.final .w>p.lema:not(.eye){font-size:clamp(1.25rem,2vw,1.6rem);line-height:1.5;color:var(--txt);margin-bottom:18px}
+/* rodapé sem foto, centralizado */
+footer .fg{grid-template-columns:1fr;gap:0}
+footer .fg>div:first-child{text-align:center}
+footer .fg>div:first-child>img{width:240px;margin-inline:auto}
+@media(max-width:600px){footer .fg>div:first-child>img{width:205px}}
+
+/* mesmo espaçamento em cima e embaixo de todas as partes */
+main{--esp:clamp(60px,6.5vw,96px)}
+main>section,main>.sobreposto{padding:var(--esp) 0}
+main>.sobreposto{margin-top:0;background:var(--off)}
+main>.sobreposto>.w{padding-top:0;padding-bottom:0;margin-top:0;margin-bottom:0}
+main>section.final{padding-bottom:0}.final .fita{margin-top:var(--esp)}
+.cuid .centro>p:not(.eye){margin-top:20px}.cuid .centro>p.eye{margin-top:0}
+/* fundos alternados: Cuidados no bege, Abordagem no claro */
+main>section.cuid{background:var(--creme)}
+main>section.bege:not(.final){background:var(--off)}
+main>section.bege:not(.final) .pilares li{background:var(--creme)}
+
+/* computador: logo um pouco mais baixa no topo, perto do texto */
+@media(min-width:901px){.hdr .w>a:first-child{transition:translate .3s}.hdr:not(.rolou) .w>a:first-child{translate:0 min(30px,3.2vh)}}
+
+/* abertura: 4 linhas no celular e tablet, 3 no computador */
+.abre br.d{display:none}
+@media(min-width:901px){.abre br.m{display:none}.abre br.d{display:inline}.hero p.abre{max-width:none;white-space:nowrap;font-size:clamp(1.08rem,1.52vw,1.38rem)}}
+
+/* passo a passo: título em uma linha no computador */
+@media(min-width:901px){.como h2.uma br{display:none}.como h2.uma{white-space:nowrap}}
+</style></head><body>
+<header class="hdr"><div class="w"><a href="#inicio" aria-label="Início"><img src="images/logo.webp" alt="Dra. Fernanda Leão, médica" width="700" height="431"></a><a class="btn " href="https://wa.me/5599982630150?text=Ol%C3%A1%2C%20Dra.%20Fernanda%21%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta." target="_blank" rel="noopener">Agendar consulta</a></div></header>
+<main id="inicio">
+<div class="hero"><div class="w g">
+<div class="htxt"><h1>Cuidar da mente começa por <em>escutar a sua história.</em></h1>
+<p class="abre">Sou a Dra. Fernanda Leão, médica <br class="m">com atenção à <br class="d">saúde mental. Atendo <br class="m">em Barra do Corda (MA), <br class="d">olhando para <br class="m">você e para o contexto em que vive.</p>
+<div class="assina"><p><strong>Dra. Fernanda Leão</strong>Médica · CRM 12894 · RQE 6363</p></div>
+<div class="cta"><a class="btn " href="https://wa.me/5599982630150?text=Ol%C3%A1%2C%20Dra.%20Fernanda%21%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta." target="_blank" rel="noopener">Falar com a Dra. Fernanda<span aria-hidden="true">→</span></a></div></div>
+<div class="hfoto"><div class="halo"><img src="images/topo-recorte.webp" alt="Dra. Fernanda Leão de jaleco branco e blusa vermelha" width="929" height="1252" fetchpriority="high"></div></div>
+</div></div>
+<div class="faixa mov" aria-hidden="true"><div class="roda"><span>Saúde mental</span><i></i><span>Medicina da família</span><i></i><span>Escuta qualificada</span><i></i><span>Acolhimento</span><i></i><span>Saúde mental</span><i></i><span>Medicina da família</span><i></i><span>Escuta qualificada</span><i></i><span>Acolhimento</span><i></i><span>Saúde mental</span><i></i><span>Medicina da família</span><i></i><span>Escuta qualificada</span><i></i><span>Acolhimento</span><i></i><span>Saúde mental</span><i></i><span>Medicina da família</span><i></i><span>Escuta qualificada</span><i></i><span>Acolhimento</span><i></i><span>Saúde mental</span><i></i><span>Medicina da família</span><i></i><span>Escuta qualificada</span><i></i><span>Acolhimento</span><i></i><span>Saúde mental</span><i></i><span>Medicina da família</span><i></i><span>Escuta qualificada</span><i></i><span>Acolhimento</span><i></i></div></div>
+<div class="sobreposto"><div class="w caixa">
+<div class="centro rv"><p class="eye">Atendimento</p><h2>O que esperar da <em>sua consulta</em></h2><p>A saúde mental não se trata de forma isolada. Por isso, o cuidado considera a sua história, a sua rotina e a sua família.</p></div>
+<div class="bgrid"><article class="bcard rv"><span class="bola" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 0 1 12 0c0 3-2.500 4-3.500 6S13.500 21 10 21a3 3 0 0 1-3-2.500"/><path d="M9 9.500a3 3 0 0 1 6 0c0 1.800-2.500 2-2.500 4"/><path d="M9.500 13a1.500 1.500 0 0 1 0 3"/></svg></span><div><span class="n">01</span><p class="eye">Escuta</p><h3 class="dk">Tempo para ouvir</h3><h3 class="mb">Escuta</h3><p class="perg">“O que está pesando em mim?”</p><p>Você conta o que está sentindo, desde quando e como isso pesa na rotina.</p></div></article><article class="bcard rv"><span class="bola" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6"/><path d="M16 5a3 3 0 0 1 0 6M18 14c2 1 3 3 3 6"/></svg></span><div><span class="n">02</span><p class="eye">Avaliação</p><h3 class="dk">Você por inteiro</h3><h3 class="mb">Avaliação</h3><p class="perg">“O que mais está envolvido nisso?”</p><p>Corpo, mente, história e contexto familiar entram na avaliação.</p></div></article><article class="bcard rv"><span class="bola" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v14H4z"/><path d="M4 10h16M8 3v5M16 3v5"/></svg></span><div><span class="n">03</span><p class="eye">Agendamento</p><h3 class="dk">Pelo WhatsApp</h3><h3 class="mb">Agendamento</h3><p class="perg">“Como faço para marcar?”</p><p>Chame para confirmar o local, os dias e os horários disponíveis.</p></div></article></div></div></div>
+<section class="cuid"><div class="w"><div class="centro rv"><p class="eye">Cuidados</p><h2>Quando vale a pena <em>procurar atendimento</em></h2><p class="lead">Ansiedade, desânimo, noites mal dormidas e um cansaço que não passa podem ser sinais de que algo precisa de atenção.</p></div>
+<div class="palco" tabindex="0" aria-roledescription="carrossel" aria-label="Cuidados"><article class="dep" data-pos="0"><h3>Ansiedade</h3><p>Preocupação constante, aperto no peito e a mente que não desacelera merecem atenção.</p></article><article class="dep" data-pos="1" aria-hidden="true"><h3>Desânimo e tristeza</h3><p>Quando a falta de ânimo persiste e o que antes fazia sentido deixa de fazer.</p></article><article class="dep" data-pos="2" aria-hidden="true"><h3>Cansaço e esgotamento</h3><p>Sobrecarga no trabalho, em casa ou no cuidado com os filhos, como no burnout parental.</p></article><article class="dep" data-pos="3" aria-hidden="true"><h3>Medicina da família</h3><p>Um cuidado que olha a sua saúde por inteiro, incluindo a rotina e as telas em casa.</p></article><article class="dep" data-pos="-4" aria-hidden="true"><h3>Ansiedade</h3><p>Preocupação constante, aperto no peito e a mente que não desacelera merecem atenção.</p></article><article class="dep" data-pos="-3" aria-hidden="true"><h3>Desânimo e tristeza</h3><p>Quando a falta de ânimo persiste e o que antes fazia sentido deixa de fazer.</p></article><article class="dep" data-pos="-2" aria-hidden="true"><h3>Cansaço e esgotamento</h3><p>Sobrecarga no trabalho, em casa ou no cuidado com os filhos, como no burnout parental.</p></article><article class="dep" data-pos="-1" aria-hidden="true"><h3>Medicina da família</h3><p>Um cuidado que olha a sua saúde por inteiro, incluindo a rotina e as telas em casa.</p></article></div>
+<div class="pontos"><button type="button" aria-label="Ansiedade"></button><button type="button" aria-label="Desânimo e tristeza"></button><button type="button" aria-label="Cansaço e esgotamento"></button><button type="button" aria-label="Medicina da família"></button></div>
+<div class="centro"><a class="btn ouro" href="https://wa.me/5599982630150?text=Ol%C3%A1%2C%20Dra.%20Fernanda%21%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta." target="_blank" rel="noopener">Falar com a Dra. Fernanda<span aria-hidden="true">→</span></a></div></div></section>
+<section class="bege"><div class="w abord">
+<div class="folha"><img src="images/consulta.webp" alt="Dra. Fernanda Leão sentada à mesa de atendimento" loading="lazy" width="900" height="986"></div>
+<div><div class="rv"><p class="eye">Abordagem</p><h2>Conhecimento técnico e <em>escuta qualificada</em></h2>
+<p>Um atendimento humanizado une o que a medicina sabe com a atenção ao que você está contando.</p>
+<p>Em vez de olhar apenas para a queixa, busco compreender as raízes do sofrimento e construir caminhos possíveis com você.</p></div>
+<ul class="pilares"><li class="rv" tabindex="0"><h3><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M8 9h8M8 12h5"/></svg></span>Escuta</h3><p>Tempo para compreender a sua história e o que motivou a procura.</p></li><li class="rv" tabindex="0"><h3><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6"/><path d="M16 5a3 3 0 0 1 0 6M18 14c2 1 3 3 3 6"/></svg></span>Contexto familiar</h3><p>A rotina e as relações ajudam a entender as raízes do que você sente.</p></li><li class="rv" tabindex="0"><h3><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></svg></span>Acolhimento</h3><p>Um espaço seguro, que respeita o seu tempo.</p></li></ul>
+<blockquote class="rv">Cada cuidado começa pela sua história: <em>com escuta, avaliação e acompanhamento, no seu tempo.</em></blockquote></div></div></section>
+<section class="dark"><div class="w duas">
+<div class="rv"><p class="eye">Uso de medicação</p><h2>Medicação com <em>avaliação responsável</em></h2>
+<p>O medicamento pode fazer parte do cuidado em alguns casos, sempre depois de uma avaliação individual.</p>
+<p>O acompanhamento ajuda a usar com segurança, tirar dúvidas e ajustar o que for preciso.</p></div>
+<div class="rv recibo"><h3>Nem toda consulta <em>termina em receita.</em></h3>
+<p>A indicação depende do seu caso. E um tratamento em andamento não deve ser interrompido por conta própria.</p><a class="btn " href="https://wa.me/5599982630150?text=Ol%C3%A1%2C%20Dra.%20Fernanda%21%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta." target="_blank" rel="noopener">Agendar consulta<span aria-hidden="true">→</span></a></div></div></section>
+<section><div class="w sobre">
+<div class="folha rv"><img src="images/sobre.webp" alt="Dra. Fernanda Leão sorrindo, de blazer preto" loading="lazy" width="900" height="1125"></div>
+<div class="txt rv"><p class="eye">Sobre</p><h2>Dra. Fernanda Leão</h2><p class="cargo">Médica · CRM 12894 · RQE 6363</p>
+<p>Sou médica, com atuação em medicina da família e atenção à saúde mental.</p>
+<p>Meu propósito é oferecer um atendimento humanizado, unindo o conhecimento técnico à sensibilidade de ouvir de verdade.</p>
+<p>Quero que você encontre um espaço seguro e acolhedor, onde possa falar sem pressa e sem julgamento.</p><a class="btn ig" href="https://www.instagram.com/drafernandaleao/" target="_blank" rel="noopener">Acompanhe no Instagram<span aria-hidden="true">→</span></a></div></div></section>
+<section class="como"><div class="w"><div class="rv"><p class="eye">Passo a passo</p><h2 class="uma">Como funciona <br><em>o atendimento</em></h2></div>
+<ol class="quadros mov"><li class="rv" tabindex="0"><span class="num">01</span><h3>Chame no WhatsApp</h3><p>Envie uma mensagem para consultar os dias, os horários e o local.</p></li><li class="rv" tabindex="0"><span class="num">02</span><h3>Conte a sua história</h3><p>Na consulta, você fala sobre o que sente e como isso tem pesado no seu dia.</p></li><li class="rv" tabindex="0"><span class="num">03</span><h3>Entenda o seu plano</h3><p>As condutas são definidas para o seu caso e explicadas em linguagem simples.</p></li><li class="rv" tabindex="0"><span class="num">04</span><h3>Siga acompanhada</h3><p>Os retornos servem para ver a evolução e ajustar o que for preciso.</p></li></ol><div class="rv centro"><a class="btn linha" href="https://wa.me/5599982630150?text=Ol%C3%A1%2C%20Dra.%20Fernanda%21%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta." target="_blank" rel="noopener">Quero saber mais<span aria-hidden="true">→</span></a></div></div></section>
+<section><div class="w"><div class="centro rv"><p class="eye">Dúvidas</p><h2>Perguntas frequentes</h2></div><div class="faq"><details name="faq"><summary>Como funciona a primeira consulta?</summary><p>É o momento de ouvir a sua história, entender o que motivou a procura e definir os próximos passos.</p></details><details name="faq"><summary>Preciso ter um diagnóstico para marcar?</summary><p>Não. Você pode agendar mesmo sem saber dar nome ao que está sentindo.</p></details><details name="faq"><summary>Toda consulta termina em receita?</summary><p>Não necessariamente. A medicação é indicada quando há necessidade, depois da avaliação.</p></details><details name="faq"><summary>A medicação substitui a psicoterapia?</summary><p>Não. Cada uma tem seu papel e, em muitos casos, as duas caminham juntas.</p></details><details name="faq"><summary>Onde acontece o atendimento?</summary><p>Chame no WhatsApp para confirmar o local, os dias e os horários disponíveis.</p></details></div></div></section>
+<section class="bege final"><div class="w centro rv"><p class="eye">Agendamento</p><h2>Você não precisa dar conta <em>de tudo sozinha.</em></h2><p class="lema">Buscar ajuda não é fraqueza.<br>É um passo para <em>cuidar de si.</em></p><p>Chame no WhatsApp e agende sua consulta com a Dra. Fernanda Leão.</p><a class="btn " href="https://wa.me/5599982630150?text=Ol%C3%A1%2C%20Dra.%20Fernanda%21%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta." target="_blank" rel="noopener">Agendar minha consulta<span aria-hidden="true">→</span></a></div>
+<div class="fita mov" aria-hidden="true"><div class="corre"><span>Escuta qualificada</span><i></i><span>Saúde mental</span><i></i><span>Medicina da família</span><i></i><span>Acolhimento</span><i></i><span>Escuta qualificada</span><i></i><span>Saúde mental</span><i></i><span>Medicina da família</span><i></i><span>Acolhimento</span><i></i><span>Escuta qualificada</span><i></i><span>Saúde mental</span><i></i><span>Medicina da família</span><i></i><span>Acolhimento</span><i></i><span>Escuta qualificada</span><i></i><span>Saúde mental</span><i></i><span>Medicina da família</span><i></i><span>Acolhimento</span><i></i></div></div></section>
+</main>
+<footer><div class="w"><div class="fg">
+<div><img src="images/logo-clara.webp" alt="Dra. Fernanda Leão, médica" loading="lazy" width="700" height="431">
+<ul class="cont"><li><a href="https://wa.me/5599982630150?text=Ol%C3%A1%2C%20Dra.%20Fernanda%21%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta." target="_blank" rel="noopener">WhatsApp (99) 98263-0150</a></li><li><a href="https://www.instagram.com/drafernandaleao/" target="_blank" rel="noopener">@drafernandaleao</a></li><li>Barra do Corda - MA</li><li class="nome">Dra. Fernanda Leão</li><li class="reg">CRM 12894 · RQE 6363</li></ul></div>
+</div>
+<p class="aviso">As informações desta página têm caráter informativo e não substituem consulta, diagnóstico ou avaliação médica individual.</p>
+<p class="copy">© 2026 Dra. Fernanda Leão · Desenvolvido por <a href="https://www.instagram.com/melri_siragusa/" target="_blank" rel="noopener">Melri Siragusa Designer</a></p></div></footer>
+<a class="zap" href="https://wa.me/5599982630150?text=Ol%C3%A1%2C%20Dra.%20Fernanda%21%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11 19.7L3 29l6.500-1.9A13 13 0 1 0 16 3zm0 23.600c-2 0-4-.6-5.600-1.600l-.4-.2-3.800 1.100 1.100-3.700-.3-.4A10.600 10.600 0 1 1 16 26.600zm5.900-7.900c-.3-.2-1.900-1-2.200-1.100-.3-.1-.5-.2-.7.2l-1 1.200c-.2.2-.4.2-.7.1-1.9-.9-3.100-1.700-4.400-3.800-.3-.6.3-.5.9-1.700.1-.2 0-.4 0-.6l-1-2.400c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.200 1.2-1.200 2.800s1.200 3.300 1.400 3.500c.2.2 2.300 3.600 5.700 5 2.100.9 2.900 1 4 .8.6-.1 1.900-.8 2.200-1.6.3-.8.3-1.400.2-1.600-.1-.1-.3-.2-.6-.4z"/></svg></a>
+<script>
+document.documentElement.classList.add('js');
+const hd=document.querySelector('.hdr'),sc=()=>hd.classList.toggle('rolou',scrollY>40);addEventListener('scroll',sc,{passive:true});sc();
+if('IntersectionObserver' in window){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');o.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(e=>o.observe(e));
+const m=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('parado',!e.isIntersecting)));document.querySelectorAll('.mov,.agrid,.bgrid').forEach(e=>m.observe(e));
+const z=document.querySelector('.zap');new IntersectionObserver(es=>z.classList.toggle('off',es[0].isIntersecting)).observe(document.querySelector('footer'));}
+else document.querySelectorAll('.rv').forEach(e=>e.classList.add('on'));
+(function(){const palco=document.querySelector('.palco');if(!palco)return;
+const c=[...palco.children],pts=[...document.querySelectorAll('.pontos button')],n=c.length,q=pts.length;
+const calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;let o=0,t=null,visivel=false,segura=false,x=null;
+function mostra(i){o=(i%n+n)%n;c.forEach((e,k)=>{let a=(k-o+n)%n;if(a>n/2)a-=n;e.dataset.pos=a;e.setAttribute('aria-hidden',a!==0)});pts.forEach((b,k)=>b.setAttribute('aria-current',k===o%q))}
+function para(){clearInterval(t);t=null}
+function anda(){para();if(visivel&&!segura&&!calmo)t=setInterval(()=>mostra(o+1),2000)}
+c.forEach((e,k)=>e.addEventListener('click',()=>{mostra(k);anda()}));
+pts.forEach((b,k)=>b.addEventListener('click',()=>{let d=(k-o%q+q)%q;if(d>q/2)d-=q;mostra(o+d);anda()}));
+palco.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){segura=true;para()}});
+palco.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){segura=false;anda()}});
+palco.addEventListener('keydown',e=>{if(e.key==='ArrowRight')mostra(o+1);if(e.key==='ArrowLeft')mostra(o-1)});
+palco.addEventListener('touchstart',e=>{x=e.touches[0].clientX;para()},{passive:true});
+palco.addEventListener('touchend',e=>{if(x!==null){const d=e.changedTouches[0].clientX-x;if(Math.abs(d)>40)mostra(o+(d<0?1:-1));x=null}anda()});
+mostra(0);
+if('IntersectionObserver' in window)new IntersectionObserver(es=>{visivel=es[0].isIntersecting;anda()},{threshold:.3}).observe(palco);
+})();
+document.addEventListener('click',e=>{const li=e.target.closest('.pilares li,.quadros li'),ja=li&&li.classList.contains('frente');
+document.querySelectorAll('.pilares li,.quadros li').forEach(x=>x.classList.remove('frente'));
+if(li){if(ja)li.blur();else li.classList.add('frente')}});
+['.recibo','.sobre .txt'].forEach(function(sel){const box=document.querySelector(sel);if(!box)return;const bt=box.querySelector('a');
+function centra(){bt.style.marginLeft='0px';const r=document.createRange();let larg=0;const x0=box.querySelector('p').getBoundingClientRect().left;
+box.querySelectorAll('h3,p').forEach(e=>{r.selectNodeContents(e);[...r.getClientRects()].forEach(q=>larg=Math.max(larg,q.right-x0))});
+bt.style.marginLeft=Math.max(0,(larg-bt.offsetWidth)/2)+'px'}
+centra();addEventListener('resize',centra);addEventListener('load',centra);if(document.fonts)document.fonts.ready.then(centra)});
+</script></body></html>
